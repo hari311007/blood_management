@@ -1,0 +1,178 @@
+[Day   0] REGISTER donor hari O-
+[Day   0] REGISTER hospital kauvery
+[Day   0] REGISTER bank mit
+[Day   0] [mit] stored #178   O-  RBC  exp day   42  AVAILABLE
+[Day   0] STOCK-IN | unit #178 O- RBC collected day 0 bank 5
+[Day   0] [mit] stored #179   O-  PLA  exp day  365  AVAILABLE
+[Day   0] STOCK-IN | unit #179 O- PLA collected day 0 bank 5
+[Day   0] DONATION by hari: 2 unit(s)
+[Day   0] REQUEST raised #4 AB- RBC x15 URGENT (raised day 0)
+[Day   0] ISSUED to Beta Hospital (req #2): unit #49 O- RBC from North Bank (2.2 km, 17 d left) | E=0.60 M=1 P=0.93 R=0.14 => 0.729
+[Day   0] ISSUED to Beta Hospital (req #2): unit #25 O- RBC from Central Bank (12.4 km, 39 d left) | E=0.07 M=1 P=0.59 R=0.14 => 0.444
+[Day   0] ISSUED to Delta Hospital (req #1): unit #170 A+ RBC from South Bank (21.3 km, 6 d left) | E=0.86 M=1 P=0.29 R=0.06 => 0.580
+[Day   0] ISSUED to Delta Hospital (req #1): unit #171 A+ RBC from South Bank (21.3 km, 6 d left) | E=0.86 M=1 P=0.29 R=0.06 => 0.580
+[Day   0] ISSUED to Delta Hospital (req #1): unit #172 A+ RBC from South Bank (21.3 km, 6 d left) | E=0.86 M=1 P=0.29 R=0.06 => 0.580
+[Day   0] ISSUED to kauvery (req #4): unit #108 B- RBC from South Bank (17.5 km, 12 d left) | E=0.71 M=0 P=0.42 R=0.04 => 0.303
+[Day   0] ISSUED to kauvery (req #4): unit #133 A- RBC from East Bank (11.0 km, 18 d left) | E=0.57 M=0 P=0.63 R=0.04 => 0.284
+[Day   0] ISSUED to kauvery (req #4): unit #11 B- RBC from Central Bank (5.4 km, 33 d left) | E=0.21 M=0 P=0.82 R=0.04 => 0.188
+[Day   0] ISSUED to kauvery (req #4): unit #109 A- RBC from South Bank (17.5 km, 26 d left) | E=0.38 M=0 P=0.42 R=0.04 => 0.185
+[Day   0] ISSUED to kauvery (req #4): unit #101 B- RBC from South Bank (17.5 km, 35 d left) | E=0.17 M=0 P=0.42 R=0.04 => 0.111
+[Day   0] ISSUED to kauvery (req #4): unit #178 O- RBC from mit (3.0 km, 42 d left) | E=0.00 M=0 P=0.90 R=0.33 => 0.052
+[Day   0] ISSUED to Alpha Hospital (req #3): unit #40 B+ PLT from Central Bank (2.2 km, 2 d left) | E=0.60 M=1 P=0.93 R=0.09 => 0.575
+[Day   0] ISSUED to Alpha Hospital (req #3): unit #81 B+ PLT from North Bank (12.0 km, 2 d left) | E=0.60 M=1 P=0.60 R=0.09 => 0.526
+[Day   1] [mit] stored # 39   O+  PLT  exp day    5  AVAILABLE
+[Day   1] TRANSFER unit #39 Central Bank -> mit
+[Day   1] [mit] stored # 44   O+  APH  exp day    5  AVAILABLE
+[Day   1] TRANSFER unit #44 Central Bank -> mit
+[Day   1] [mit] stored # 43   O+  APH  exp day    6  AVAILABLE
+[Day   1] TRANSFER unit #43 Central Bank -> mit
+[Day   1] [mit] stored # 38   A+  PLT  exp day    4  AVAILABLE
+[Day   1] TRANSFER unit #38 Central Bank -> mit
+[Day   1] [mit] stored # 83   O+  PLT  exp day    5  AVAILABLE
+[Day   1] TRANSFER unit #83 North Bank -> mit
+[Day   1] [mit] stored # 82   B+  PLT  exp day    4  AVAILABLE
+[Day   1] TRANSFER unit #82 North Bank -> mit
+[Day   1] [mit] stored # 88   B+  APH  exp day    6  AVAILABLE
+[Day   1] TRANSFER unit #88 North Bank -> mit
+[Day   1] [mit] stored #175   A+  RBC  exp day    6  AVAILABLE
+[Day   1] TRANSFER unit #175 South Bank -> mit
+[Day   1] [mit] stored #176   A+  RBC  exp day    6  AVAILABLE
+[Day   1] TRANSFER unit #176 South Bank -> mit
+[Day   1] [mit] stored #177   A+  RBC  exp day    6  AVAILABLE
+[Day   1] TRANSFER unit #177 South Bank -> mit
+[Day   1] [mit] stored # 98   A+  RBC  exp day   12  AVAILABLE
+[Day   1] TRANSFER unit #98 South Bank -> mit
+[Day   1] [mit] stored #103   A+  RBC  exp day   12  AVAILABLE
+[Day   1] TRANSFER unit #103 South Bank -> mit
+[Day   1] [mit] stored #127   O+  PLT  exp day    5  AVAILABLE
+[Day   1] TRANSFER unit #127 South Bank -> mit
+[Day   1] [mit] stored #130   O+  PLT  exp day    5  AVAILABLE
+[Day   1] TRANSFER unit #130 South Bank -> mit
+[Day   1] [mit] stored #163   O+  PLT  exp day    4  AVAILABLE
+[Day   1] TRANSFER unit #163 East Bank -> mit
+[Day   1] [mit] stored #165   O+  PLT  exp day    4  AVAILABLE
+[Day   1] TRANSFER unit #165 East Bank -> mit
+[Day   1] [mit] stored #168   O+  APH  exp day    4  AVAILABLE
+[Day   1] TRANSFER unit #168 East Bank -> mit
+[Day   1] [mit] stored #164   O+  PLT  exp day    5  AVAILABLE
+[Day   1] TRANSFER unit #164 East Bank -> mit
+[Day   1] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   2] [North Bank] EXPIRED, removed # 85   B+  PLT  exp day    2  AVAILABLE
+[Day   2] [South Bank] EXPIRED, removed #125   A+  PLT  exp day    2  AVAILABLE
+[Day   2] [South Bank] EXPIRED, removed #128   A+  PLT  exp day    2  AVAILABLE
+[Day   2] [South Bank] EXPIRED, removed #129   B-  PLT  exp day    2  AVAILABLE
+[Day   2] [East Bank] EXPIRED, removed #162   O+  PLT  exp day    2  AVAILABLE
+[Day   2] [East Bank] EXPIRED, removed #167   B+  PLT  exp day    2  AVAILABLE
+[Day   2] [mit] stored # 19  AB+  RBC  exp day   24  AVAILABLE
+[Day   2] TRANSFER unit #19 Central Bank -> mit
+[Day   2] [East Bank] stored #131   B+  APH  exp day    6  AVAILABLE
+[Day   2] TRANSFER unit #131 South Bank -> East Bank
+[Day   2] [East Bank] stored #177   A+  RBC  exp day    6  AVAILABLE
+[Day   2] TRANSFER unit #177 mit -> East Bank
+[Day   2] [East Bank] stored # 98   A+  RBC  exp day   12  AVAILABLE
+[Day   2] TRANSFER unit #98 mit -> East Bank
+[Day   2] [East Bank] stored #103   A+  RBC  exp day   12  AVAILABLE
+[Day   2] TRANSFER unit #103 mit -> East Bank
+[Day   2] [East Bank] stored #165   O+  PLT  exp day    4  AVAILABLE
+[Day   2] TRANSFER unit #165 mit -> East Bank
+[Day   2] [East Bank] stored #168   O+  APH  exp day    4  AVAILABLE
+[Day   2] TRANSFER unit #168 mit -> East Bank
+[Day   2] [East Bank] stored # 39   O+  PLT  exp day    5  AVAILABLE
+[Day   2] TRANSFER unit #39 mit -> East Bank
+[Day   2] [East Bank] stored # 44   O+  APH  exp day    5  AVAILABLE
+[Day   2] TRANSFER unit #44 mit -> East Bank
+[Day   2] [East Bank] stored # 83   O+  PLT  exp day    5  AVAILABLE
+[Day   2] TRANSFER unit #83 mit -> East Bank
+[Day   2] [East Bank] stored #127   O+  PLT  exp day    5  AVAILABLE
+[Day   2] TRANSFER unit #127 mit -> East Bank
+[Day   2] [East Bank] stored #130   O+  PLT  exp day    5  AVAILABLE
+[Day   2] TRANSFER unit #130 mit -> East Bank
+[Day   2] [East Bank] stored #164   O+  PLT  exp day    5  AVAILABLE
+[Day   2] TRANSFER unit #164 mit -> East Bank
+[Day   2] [East Bank] stored # 43   O+  APH  exp day    6  AVAILABLE
+[Day   2] TRANSFER unit #43 mit -> East Bank
+[Day   2] [North Bank] stored # 88   B+  APH  exp day    6  AVAILABLE
+[Day   2] TRANSFER unit #88 mit -> North Bank
+[Day   2] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   3] [Central Bank] EXPIRED, removed # 37   B+  PLT  exp day    3  AVAILABLE
+[Day   3] [Central Bank] EXPIRED, removed # 42   A+  PLT  exp day    3  AVAILABLE
+[Day   3] [North Bank] EXPIRED, removed # 84   O-  PLT  exp day    3  AVAILABLE
+[Day   3] [South Bank] EXPIRED, removed #126   O+  PLT  exp day    3  AVAILABLE
+[Day   3] [mit] stored # 65   B+  RBC  exp day   29  AVAILABLE
+[Day   3] TRANSFER unit #65 North Bank -> mit
+[Day   3] [mit] stored # 57   B+  RBC  exp day   32  AVAILABLE
+[Day   3] TRANSFER unit #57 North Bank -> mit
+[Day   3] [mit] stored # 70   B+  RBC  exp day   38  AVAILABLE
+[Day   3] TRANSFER unit #70 North Bank -> mit
+[Day   3] [mit] stored # 53   B+  RBC  exp day   39  AVAILABLE
+[Day   3] TRANSFER unit #53 North Bank -> mit
+[Day   3] [mit] stored #102   O+  RBC  exp day   26  AVAILABLE
+[Day   3] TRANSFER unit #102 South Bank -> mit
+[Day   3] [mit] stored #100   O+  RBC  exp day   32  AVAILABLE
+[Day   3] TRANSFER unit #100 South Bank -> mit
+[Day   3] [mit] stored #111   O+  RBC  exp day   33  AVAILABLE
+[Day   3] TRANSFER unit #111 South Bank -> mit
+[Day   3] [mit] stored #106   O+  RBC  exp day   35  AVAILABLE
+[Day   3] TRANSFER unit #106 South Bank -> mit
+[Day   3] [mit] stored # 96   O+  RBC  exp day   38  AVAILABLE
+[Day   3] TRANSFER unit #96 South Bank -> mit
+[Day   3] [mit] stored #145   B+  RBC  exp day   22  AVAILABLE
+[Day   3] TRANSFER unit #145 East Bank -> mit
+[Day   3] [mit] stored #140   B+  RBC  exp day   29  AVAILABLE
+[Day   3] TRANSFER unit #140 East Bank -> mit
+[Day   3] [mit] stored #147   B+  RBC  exp day   34  AVAILABLE
+[Day   3] TRANSFER unit #147 East Bank -> mit
+[Day   3] [mit] stored #135   B+  RBC  exp day   37  AVAILABLE
+[Day   3] TRANSFER unit #135 East Bank -> mit
+[Day   3] [mit] stored #142   B+  RBC  exp day   42  AVAILABLE
+[Day   3] TRANSFER unit #142 East Bank -> mit
+[Day   3] [South Bank] stored # 39   O+  PLT  exp day    5  AVAILABLE
+[Day   3] TRANSFER unit #39 East Bank -> South Bank
+[Day   3] [South Bank] stored # 44   O+  APH  exp day    5  AVAILABLE
+[Day   3] TRANSFER unit #44 East Bank -> South Bank
+[Day   3] [South Bank] stored # 83   O+  PLT  exp day    5  AVAILABLE
+[Day   3] TRANSFER unit #83 East Bank -> South Bank
+[Day   3] [South Bank] stored #127   O+  PLT  exp day    5  AVAILABLE
+[Day   3] TRANSFER unit #127 East Bank -> South Bank
+[Day   3] [South Bank] stored #130   O+  PLT  exp day    5  AVAILABLE
+[Day   3] TRANSFER unit #130 East Bank -> South Bank
+[Day   3] [South Bank] stored #164   O+  PLT  exp day    5  AVAILABLE
+[Day   3] TRANSFER unit #164 East Bank -> South Bank
+[Day   3] [South Bank] stored # 43   O+  APH  exp day    6  AVAILABLE
+[Day   3] TRANSFER unit #43 East Bank -> South Bank
+[Day   3] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   4] [Central Bank] EXPIRED, removed # 41   O+  PLT  exp day    4  AVAILABLE
+[Day   4] [North Bank] EXPIRED, removed # 86   O+  PLT  exp day    4  AVAILABLE
+[Day   4] [South Bank] EXPIRED, removed #132   B+  APH  exp day    4  AVAILABLE
+[Day   4] [East Bank] EXPIRED, removed #166   A-  PLT  exp day    4  AVAILABLE
+[Day   4] [East Bank] EXPIRED, removed #165   O+  PLT  exp day    4  AVAILABLE
+[Day   4] [East Bank] EXPIRED, removed #168   O+  APH  exp day    4  AVAILABLE
+[Day   4] [mit] EXPIRED, removed # 38   A+  PLT  exp day    4  AVAILABLE
+[Day   4] [mit] EXPIRED, removed # 82   B+  PLT  exp day    4  AVAILABLE
+[Day   4] [mit] EXPIRED, removed #163   O+  PLT  exp day    4  AVAILABLE
+[Day   4] [Central Bank] stored # 43   O+  APH  exp day    6  AVAILABLE
+[Day   4] TRANSFER unit #43 South Bank -> Central Bank
+[Day   4] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   5] [North Bank] EXPIRED, removed # 87   A+  APH  exp day    5  AVAILABLE
+[Day   5] [South Bank] EXPIRED, removed # 39   O+  PLT  exp day    5  AVAILABLE
+[Day   5] [South Bank] EXPIRED, removed # 44   O+  APH  exp day    5  AVAILABLE
+[Day   5] [South Bank] EXPIRED, removed # 83   O+  PLT  exp day    5  AVAILABLE
+[Day   5] [South Bank] EXPIRED, removed #127   O+  PLT  exp day    5  AVAILABLE
+[Day   5] [South Bank] EXPIRED, removed #130   O+  PLT  exp day    5  AVAILABLE
+[Day   5] [South Bank] EXPIRED, removed #164   O+  PLT  exp day    5  AVAILABLE
+[Day   5] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   6] [Central Bank] EXPIRED, removed # 43   O+  APH  exp day    6  AVAILABLE
+[Day   6] [North Bank] EXPIRED, removed # 88   B+  APH  exp day    6  AVAILABLE
+[Day   6] [South Bank] EXPIRED, removed #173   A+  RBC  exp day    6  AVAILABLE
+[Day   6] [South Bank] EXPIRED, removed #174   A+  RBC  exp day    6  AVAILABLE
+[Day   6] [East Bank] EXPIRED, removed #131   B+  APH  exp day    6  AVAILABLE
+[Day   6] [East Bank] EXPIRED, removed #177   A+  RBC  exp day    6  AVAILABLE
+[Day   6] [mit] EXPIRED, removed #175   A+  RBC  exp day    6  AVAILABLE
+[Day   6] [mit] EXPIRED, removed #176   A+  RBC  exp day    6  AVAILABLE
+[Day   6] [mit] stored #103   A+  RBC  exp day   12  AVAILABLE
+[Day   6] TRANSFER unit #103 East Bank -> mit
+[Day   6] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   7] [East Bank] EXPIRED, removed #169   B-  APH  exp day    7  AVAILABLE
+[Day   7] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   8] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
+[Day   9] SHORTAGE for req #4: No compatible unit: AB- RBC for kauvery
